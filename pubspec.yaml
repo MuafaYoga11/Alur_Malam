@@ -1,0 +1,34 @@
+name: uts
+description: Alur Malam — katalog serial TV sesuai rancangan GUI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+  fonts:
+    - family: Cinzel
+      fonts:
+        - asset: fonts/Cinzel.ttf
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter_18pt-Regular.ttf
+    - family: Ndot57Caps
+      fonts:
+        - asset: fonts/Ndot57Caps-Regular.otf
+
